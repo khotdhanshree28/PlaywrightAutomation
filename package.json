@@ -1,0 +1,19 @@
+{
+  "name": "atptwds-0700-pm-28-sepproject",
+  "version": "1.0.0",
+  "main": "index.js",
+ "scripts": {
+    "sanity": "npx playwright test --grep @sanity --project=chrome",
+    "regression": "npx playwright test --grep @regression --project=firefox",
+    "sanityORregression": "npx playwright test --grep @sanity|@regression --project=chrome"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "allure-playwright": "^3.15.0"
+  }
+}
